@@ -1,6 +1,6 @@
 # trend-engine — run summary
 
-_Last run: **2026-12-29 01:37 UTC** · mode: **shadow (not posting)**_
+_Last run: **2026-12-29 14:47 UTC** · mode: **shadow (not posting)**_
 
 ## This run
 - No campaigns configured (set `autopilot.clip_campaigns` in config.yaml).
